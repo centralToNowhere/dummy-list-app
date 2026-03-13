@@ -1,0 +1,30 @@
+.table {
+  :global(.ant-checkbox-checked:after) {
+    display: none;
+  }
+
+  :global(.ant-table-thead) {
+    height: 73px;
+  }
+
+  :global(.ant-table-tbody tr) {
+    height: 71px;
+  }
+
+  :global(.ant-table-row-selected) {
+    > :first-child::before {
+      content: '';
+      display: block;
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 3px;
+      height: 100%;
+      background-color: var(--color-background-accent);
+    }
+    
+    > :first-child {
+      position: relative;
+    }
+  }
+}

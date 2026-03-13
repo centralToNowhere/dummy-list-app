@@ -1,0 +1,17 @@
+.base {
+  :global(.ant-btn-icon) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.customIcon {
+  background-color: var(--color-background-primary) !important;
+  color: var(--color-secondary);
+  border: none;
+  box-shadow: 0 2px 4px rgba(36, 46, 219, 0.12);
+  min-width: auto;
+  border-radius: 23px;
+  min-width: 57px;
+}

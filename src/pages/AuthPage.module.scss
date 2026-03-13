@@ -1,0 +1,117 @@
+.authContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  padding: 58px;
+  background: 
+    linear-gradient(180deg, #f8f8f8 0%, #ffffff 50%) padding-box,
+    linear-gradient(to bottom, #EDEDED 20%, #ffffff 100%) border-box;
+  border-radius: 34px;
+  background-origin: border-box; /* Ensures the gradient covers the border area */
+  background-clip: padding-box, border-box;
+}
+
+.authContaienrWrapper {
+  background: var(--color-secondary);
+  padding: 6px;
+  width: 515px;
+  border-radius: 40px;
+  box-shadow: 0px 24px 32px rgba(0, 0, 0, 0.04);
+  box-sizing: content-box;
+}
+
+.iconContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.welcomeSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+  text-align: center;
+  width: 100%;
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+}
+
+.errorAlert {
+  margin-bottom: 16px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  display: block;
+}
+
+.passwordContainer {
+  margin-bottom: 20px;
+}
+
+.checkboxContainer {
+  margin-bottom: 20px;
+}
+
+.checkbox {
+  font-size: 16px;
+}
+
+.buttonContainer {
+  margin-bottom: 16px;;
+}
+
+.dividerContainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.orLine {
+  flex: 1;
+  height: 1px;
+  background-color: var(--color-border-divider);
+}
+
+.orText {
+  white-space: nowrap;
+}
+
+.createAccountContainer {
+  text-align: center;
+  margin-top: 8px;
+}
+
+.createLink {
+  margin-left: 4px;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+}
+
+.createLink:hover {
+  color: var(--color-accent-hover-dark);
+}
+
+/* Override centered layout for auth */
+:global(.centered-layout) {
+  background: var(--color-background-light) !important;
+}

@@ -1,0 +1,118 @@
+.heading {
+    &1 {
+      font-family: 'Inter';
+      font-weight: 600;
+      font-size: 40px;
+      line-height: 110%;
+      letter-spacing: -0.015em;
+      color: var(--color-text-primary);
+    }
+
+    &2 {
+      font-family: 'Inter';
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 45px;
+      color: var(--color-text-primary);
+    }
+
+    &3 {
+      font-family: 'Inter';
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 20px;
+      color: var(--color-text-tertiary);
+    }
+
+    &4 {
+      font-family: 'Open Sans';
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 22px;
+      text-align: center;
+      color: var(--color-text-dark);
+    }
+
+    &5 {
+      font-family: 'Inter';
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 30px;
+      color: var(--color-text-quaternary);
+    }
+
+  &1, &2, &3, &4, &5 {
+    margin: 0;
+  }
+}
+
+.subtitle {
+    &1 {
+      font-family: 'Inter';
+      font-weight: 500;
+      font-size: 16px;
+      color: var(--color-text-muted);
+    }
+
+    &2 {
+      font-family: 'Inter';
+      font-weight: 400;
+      font-size: 14px;
+      color: var(--color-text-muted);
+    }
+
+    &3 {
+      font-family: 'Inter';
+      font-weight: 400;
+      font-size: 18px;
+      color: var(--color-gray-dark);
+    }
+
+    &4 {
+      font-family: 'Inter';
+      font-weight: 500;
+      font-size: 18px;
+      color: var(--color-gray-mediumLight);
+    }
+
+    &5 {
+      font-family: 'Roboto Mono';
+      font-weight: 400;
+      font-size: 18px;
+      color: var(--color-text-muted);
+    }
+
+    &6 {
+      font-family: 'Roboto Mono';
+      font-weight: 400;
+      font-size: 18px;
+      color: var(--color-text-tertiary);
+    }
+
+  &1, &2, &3, &4, &5, &6 {
+    margin: 0;
+  }
+}
+
+.paragraph {
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 16px;
+  text-align: center;
+  color: var(--color-text-dark);
+}
+
+.inputPlaceholder {
+  font-family: 'Inter';
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--color-text-placeholder);
+}
+
+.inputText {
+  font-family: 'Inter';
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+  color: var(--color-text-primary);
+}

@@ -1,0 +1,97 @@
+/* Products Table Styling to match Figma Design */
+
+.products-table .ant-table {
+  background-color: var(--color-secondary);
+  border-radius: 8px;
+}
+
+.products-table .ant-table-thead > tr > th {
+  background-color: var(--color-background-light);
+  font-weight: 600;
+  border-bottom: 1px solid var(--color-gray-medium);
+  color: var(--color-text-muted);
+  cursor: pointer;
+  user-select: none;
+}
+
+.products-table .ant-table-thead > tr > th:hover {
+  background-color: var(--color-gray-lighter);
+}
+
+.products-table .ant-table-tbody > tr > td {
+  border-bottom: 1px solid var(--color-gray-medium);
+  padding: 12px 16px;
+}
+
+.products-table .ant-table-tbody > tr:hover > td {
+  background-color: var(--color-gray-lightest);
+}
+
+.products-table .ant-table-cell {
+  padding: 12px 16px;
+}
+
+.products-table .ant-checkbox {
+  cursor: pointer;
+}
+
+.products-table .text-gray-400 {
+  color: var(--color-text-placeholder);
+}
+
+/* Pagination styling */
+.products-table .ant-pagination {
+  margin-top: 20px;
+}
+
+.products-table .ant-pagination-item-active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.products-table .ant-pagination-item-active > a {
+  color: white;
+}
+
+/* Product Title and Category */
+.productTitle {
+  margin: 0;
+}
+
+.productCategory {
+  margin-top: 4px;
+}
+
+/* Table cell typography */
+.brandCell {
+  display: block;
+}
+
+.tableCell {
+  display: block;
+}
+
+/* Titles */
+.titleNoMargin {
+  margin: 0;
+}
+
+.titleWithMinWidth {
+  margin: 0;
+  min-width: max-content;
+}
+
+/* Price Column - Roboto Mono */
+.priceCell {
+  display: block;
+  font-family: 'Roboto Mono', monospace;
+}
+
+.priceCellFraction {
+  display: inline;
+}
+
+/* Input styling */
+.largeInput {
+  border-radius: 6px;
+}

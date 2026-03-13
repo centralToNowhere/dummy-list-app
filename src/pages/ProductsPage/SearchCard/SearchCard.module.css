@@ -1,0 +1,26 @@
+.cardSearch {
+  :global(.ant-card-body) {
+    padding-block: 26px;
+  }
+}
+
+.cardTitleContainer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  position: relative;
+}
+
+.searchInput {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 6px;
+  max-width: 1023px;
+}
+
+.progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+}

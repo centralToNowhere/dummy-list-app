@@ -1,0 +1,33 @@
+.product-thumbnail {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border-light);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.product-thumbnail-placeholder {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border-light);
+  background-color: var(--color-placeholder-bg);
+  flex-shrink: 0;
+}
+
+.product-title-container {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.rating-low {
+    color: var(--color-rating-low);
+}
+
+.rowPlusButton {
+  svg path {
+    stroke: currentColor;
+  }
+}

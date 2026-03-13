@@ -1,0 +1,10 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .recordCounter {
+    display: inline-flex;
+    gap: 4px;
+  }
+}
