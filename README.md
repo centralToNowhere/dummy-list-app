@@ -10,8 +10,9 @@ npm install
 
 ## Setup
 ```bash
-create .env and add line VITE_DUMMY_API_BASE_URL=https://dummyjson.com/
+touch .env
 ```
+add line VITE_DUMMY_API_BASE_URL=https://dummyjson.com/
 
 ## Development
 
