@@ -2,6 +2,23 @@
 
 A modern React application for managing products with authentication, built with Vite, TypeScript, Ant Design, and MobX-state-tree.
 
+## Installation
+
+```bash
+npm install
+```
+
+## Setup
+```bash
+create .env and add line VITE_DUMMY_API_BASE_URL=https://dummyjson.com/
+```
+
+## Development
+
+```bash
+npm run dev
+```
+
 ## Features
 
 - ✅ **Authentication**: Login/registration with persistent session tokens
@@ -21,7 +38,7 @@ A modern React application for managing products with authentication, built with
 - **UI Library**: Ant Design 6
 - **Styling**: Tailwind CSS
 - **Routing**: React Router v6
-- **State Management**: MobX-state-tree with mst-persist
+- **State Management**: MobX-state-tree
 - **Testing**: Jest + React Testing Library
 - **HTTP Client**: Axios
 
@@ -38,18 +55,6 @@ src/
 ├── App.tsx          # Root component
 ├── main.tsx         # Entry point
 └── index.css        # Global styles
-```
-
-## Installation
-
-```bash
-npm install
-```
-
-## Development
-
-```bash
-npm run dev
 ```
 
 The application will be available at `http://localhost:5173`
