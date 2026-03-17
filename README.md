@@ -20,6 +20,10 @@ add line VITE_DUMMY_API_BASE_URL=https://dummyjson.com/
 npm run dev
 ```
 
+## Сredentials for testing
+username: emilys
+password: emilyspass
+
 ## Features
 
 - ✅ **Authentication**: Login/registration with persistent session tokens
